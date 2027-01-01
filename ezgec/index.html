@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ezgeç: Araba Savaş Oyunu</title>
+<meta name="description" content="Gaza bas, takla at, dev boss’ları ez geç. iPhone için ücretsiz araba savaş oyunu.">
+<meta name="apple-itunes-app" content="app-id=6803117688">
+<meta name="theme-color" content="#160b26">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ezgeç: Araba Savaş Oyunu">
+<meta property="og:description" content="Gaza bas, takla at, dev boss’ları ez geç.">
+<meta property="og:image" content="https://iterabytee.github.io/ezgec/1.jpg">
+<meta property="og:url" content="https://iterabytee.github.io/ezgec/">
+<link rel="icon" href="ikon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:#160b26;color:#f6f0ff;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit;-webkit-tap-highlight-color:transparent}
+img,video{display:block;max-width:100%}
+:focus-visible{outline:3px solid #ff8a1e;outline-offset:4px;border-radius:12px}
+.sahne{display:block;position:relative;background:#3a1730}
+.sahne video{width:100%;height:min(46svh,520px);object-fit:cover;object-position:50% 60%}
+.sahne::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,#160b26);pointer-events:none}
+.giris{position:relative;margin-top:-52px;padding:0 20px;text-align:center;display:grid;justify-items:center}
+.ikon{width:88px;height:88px;border-radius:20px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+h1{margin:2px 0 0;line-height:0}
+h1 img{width:200px;height:auto}
+.soz{margin:0 0 18px;font-size:19px;font-weight:600;max-width:22em;text-wrap:balance}
+.rozet img{width:248px;height:auto}
+.not{margin:14px 0 0;font-size:14px;color:#c9b8e6;text-wrap:balance}
+.kareler{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:34px;padding:0 20px 6px;scrollbar-width:none}
+.kareler::-webkit-scrollbar{display:none}
+.kareler img{flex:none;width:min(78vw,420px);height:auto;border-radius:14px;scroll-snap-align:center;background:#2a1744}
+footer{padding:30px 20px 24px;font-size:13px;color:#a998c9;text-align:center}
+footer a{display:inline-block;padding:10px 12px;color:#d8c9f2}
+footer p{margin:6px auto 0;max-width:36em;text-wrap:balance}
+.yardim{position:fixed;inset:0;z-index:2;display:grid;align-items:end;background:rgba(10,4,20,.72)}
+.yardim[hidden]{display:none}
+.yardim div{background:#2a1748;border-radius:22px 22px 0 0;padding:24px 20px calc(18px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;text-align:center;max-width:560px;width:100%;margin:0 auto}
+.yardim h2{margin:0;font-size:21px}
+.yardim p{margin:0 0 4px;color:#d8c9f2;font-size:16px}
+.dugme{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:inherit;font-weight:700;line-height:1.2;text-decoration:none;background:#45296f;color:#f6f0ff}
+.dugme.ana{background:#ff8a1e;color:#1b0e2e}
+.dugme.sade{background:none;font-weight:400;color:#c9b8e6;padding:12px}
+@media(min-width:820px){.sahne{max-width:760px;margin:0 auto;background:none}.sahne video{height:min(56svh,560px)}.kareler{justify-content:safe center}.kareler img{width:300px}}
+</style>
+</head>
+<body>
+<main>
+<a class="sahne" data-magaza href="https://apps.apple.com/tr/app/id6803117688" aria-label="Ezgeç’i App Store’da aç"><video src="oyun.mp4" poster="oyun.jpg" width="640" height="534" muted loop playsinline autoplay></video></a>
+<section class="giris">
+<img class="ikon" src="ikon.png" alt="" width="88" height="88">
+<h1><img src="ad.png" alt="Ezgeç" width="200" height="91"></h1>
+<p class="soz">Gaza bas, takla at, dev boss’ları ez geç.</p>
+<a class="rozet" id="rozet" data-magaza href="https://apps.apple.com/tr/app/id6803117688"><img src="rozet.svg" alt="App Store’dan indirin" width="248" height="66"></a>
+<p class="not">iPhone için ücretsiz. Uygulama içi satın alma ve reklam var.</p>
+</section>
+<section class="kareler" aria-label="Oyundan kareler">
+<img src="1.jpg" alt="Dev boss’ları ez geç: Lav Titanı ile savaş" width="840" height="387">
+<img src="3.jpg" alt="Yer çekimi ters döndü" width="840" height="387" loading="lazy">
+<img src="4.jpg" alt="Gaza bas, ateş et" width="840" height="387" loading="lazy">
+<img src="5.jpg" alt="Tüm araçları keşfet: garaj" width="840" height="387" loading="lazy">
+</section>
+</main>
+<footer>
+<a href="https://iterabytee.github.io/trucalypse/#gizlilik">Gizlilik</a><a href="https://iterabytee.github.io/trucalypse/#destek">Destek</a>
+<p>Apple, Apple logosu ve App Store, Apple Inc. şirketinin markalarıdır.</p>
+</footer>
+<div class="yardim" id="yardim" role="dialog" aria-modal="true" aria-labelledby="yb" hidden><div>
+<h2 id="yb">App Store açılmadı mı?</h2>
+<p>Bu uygulamanın tarayıcısı bazen App Store’u açmıyor. Safari açar.</p>
+<a class="dugme ana" id="safari" href="x-safari-https://apps.apple.com/tr/app/id6803117688">Safari’de aç</a>
+<button class="dugme" id="kopya" type="button">Bağlantıyı kopyala</button>
+<p>Ya da App Store’da “Ezgeç” diye ara.</p>
+<button class="dugme sade" id="kapat" type="button">Kapat</button>
+</div></div>
+<script>
+// İzleme ve çerez yok. Instagram ve Facebook'un iç tarayıcısı App Store'a geçmezse (sayfa 1,8 sn sonra hâlâ görünürse) yedek yolları gösterir.
+{
+const MAGAZA="https://apps.apple.com/tr/app/id6803117688", $=i=>document.getElementById(i), yardim=$("yardim");
+const ua=navigator.userAgent, ic=/Instagram|FBAN|FBAV|FB_IAB|Messenger|Barcelona/.test(ua), iphone=/iPhone|iPad|iPod/.test(ua);
+let sayac=0;
+const goster=a=>{yardim.hidden=!a; if(a)$("safari").focus({preventScroll:true})};
+if(ic&&iphone)for(const a of document.querySelectorAll("[data-magaza]"))a.addEventListener("click",()=>{clearTimeout(sayac);sayac=setTimeout(()=>goster(true),1800)});
+document.addEventListener("visibilitychange",()=>{if(document.hidden){clearTimeout(sayac);goster(false)}});
+addEventListener("pagehide",()=>clearTimeout(sayac));
+$("kapat").onclick=()=>goster(false);
+yardim.onclick=e=>{if(e.target===yardim)goster(false)};
+$("kopya").onclick=async()=>{let t="Kopyalandı, Safari’ye yapıştır";try{await navigator.clipboard.writeText(MAGAZA)}catch{t="Kopyalanamadı: App Store’da “Ezgeç” ara"}$("kopya").textContent=t};
+const v=document.querySelector("video");if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.autoplay=false;v.pause()}else v.play().catch(()=>{});
+}
+</script>
+</body>
+</html>
